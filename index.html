@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Classic Pinoy Snacks — Discontinued</title>
+	<link rel="stylesheet" href="assets/styles.css">
+ </head>
+ <body>
+	<header>
+		<h1>Classic Pinoy Snacks</h1>
+		<p class="subtitle">Choose a snack, enter cash and quantity. The server will tell you if the transaction succeeds and return change.</p>
+	</header>
+
+	<main>
+		<section class="snacks">
+
+			<form class="snack-form" data-snack="munchers" data-price="7" novalidate>
+				<img src="img/munchers.svg" alt="Munchers">
+				<h2>Muncher — PHP 7</h2>
+				<label>Cash
+					<input name="cash" type="number" step="0.01" min="0" placeholder="Enter cash">
+				</label>
+				<label>Quantity
+					<input name="qty" type="number" step="1" min="1" placeholder="Enter quantity" value="1">
+				</label>
+				<button type="submit">Buy</button>
+				<div class="result" aria-live="polite"></div>
+			</form>
+
+			<form class="snack-form" data-snack="doodoo" data-price="5" novalidate>
+				<img src="img/doodoo.svg" alt="DooDoo">
+				<h2>DooDoo — PHP 5</h2>
+				<label>Cash
+					<input name="cash" type="number" step="0.01" min="0" placeholder="Enter cash">
+				</label>
+				<label>Quantity
+					<input name="qty" type="number" step="1" min="1" placeholder="Enter quantity" value="1">
+				</label>
+				<button type="submit">Buy</button>
+				<div class="result" aria-live="polite"></div>
+			</form>
+
+			<form class="snack-form" data-snack="vinegar_pusit" data-price="2" novalidate>
+				<img src="img/vinegar_pusit.svg" alt="Vinegar Pusit">
+				<h2>Vinegar Pusit — PHP 2</h2>
+				<label>Cash
+					<input name="cash" type="number" step="0.01" min="0" placeholder="Enter cash">
+				</label>
+				<label>Quantity
+					<input name="qty" type="number" step="1" min="1" placeholder="Enter quantity" value="1">
+				</label>
+				<button type="submit">Buy</button>
+				<div class="result" aria-live="polite"></div>
+			</form>
+
+		</section>
+	</main>
+
+
+	<script src="assets/script.js"></script>
+</body>
+</html>

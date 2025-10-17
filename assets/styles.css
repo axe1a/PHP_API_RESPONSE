@@ -1,0 +1,38 @@
+:root{
+	--card-bg:#fff;
+	--muted:#666;
+	--accent:#1976d2;
+	--success:#2e7d32;
+	--error:#c62828;
+}
+*{box-sizing:border-box}
+body{
+	font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;
+	margin:20px;
+	background:#f7f9fc;
+	color:#222;
+}
+header{text-align:center;margin-bottom:18px}
+.subtitle{color:var(--muted);margin-top:6px}
+.snacks{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.snack-form{
+	background:var(--card-bg);
+	border:1px solid #e6e9ef;
+	padding:14px;
+	width:280px;
+	border-radius:10px;
+	text-align:center;
+	box-shadow:0 6px 18px rgba(18,38,63,0.06);
+}
+.snack-form img{width:120px;height:120px;object-fit:contain;margin-bottom:10px}
+.snack-form h2{font-size:18px;margin:6px 0}
+.snack-form label{display:block;margin:8px 0;text-align:left}
+.snack-form input{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+.snack-form button{margin-top:10px;padding:10px 14px;background:var(--accent);color:#fff;border:none;border-radius:8px;cursor:pointer}
+.snack-form button:active{transform:translateY(1px)}
+.result{margin-top:10px;font-weight:600;min-height:1.2em}
+.result.success{color:var(--success)}
+.result.error{color:var(--error)}
+footer{margin-top:18px;text-align:center;color:var(--muted)}
+.note{font-size:13px}
+
